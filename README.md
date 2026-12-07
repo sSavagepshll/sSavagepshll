@@ -12,7 +12,7 @@ Ordens de manutenção para chão de fábrica, com totem de autoatendimento, Kan
 Meu primeiro projeto: administração centralizada de servidores e estações Windows.
 `PowerShell` `WinRM`
 
-### 📦 [Portal de cadastro de produtos](https://github.com/sSavagepshll/CDTRos)
+### 📦 [Portal de cadastro de produtos](https://github.com/sSavagepshll/portal-cadastro-produtos)
 Solicitações de cadastro com imagens, painel da equipe e notificações por e-mail.
 `Flask` `PostgreSQL` `Redis` `Docker`
 
