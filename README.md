@@ -11,8 +11,8 @@ Ordens de manutenção para chão de fábrica, com totem de autoatendimento, Kan
 `Next.js` `TypeScript` `Fastify` `PostgreSQL` `Docker`
 
 ### 🖥️ [Savage Hub](https://github.com/sSavagepshll/savagehub-code)
-Meu primeiro projeto: administração centralizada de servidores e estações Windows.
-`PowerShell` `WinRM`
+Meu primeiro projeto, hoje um aplicativo desktop (e CLI) para monitorar e administrar servidores e estações Windows.
+`PowerShell` `Python` `PySide6` `WinRM`
 
 ### 📦 [Portal de cadastro de produtos](https://github.com/sSavagepshll/portal-cadastro-produtos)
 Solicitações de cadastro com imagens, painel da equipe e notificações por e-mail.
