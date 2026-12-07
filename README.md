@@ -1,6 +1,8 @@
 # Olá, eu sou o Guilherme 👋
 
-Analista de TI e estudante de Ciência da Computação. Gosto de transformar problemas do dia a dia da TI e da fábrica em ferramentas: automação com PowerShell e sistemas web.
+**Automação e sistemas sob medida, com arquitetura sólida e desenvolvimento acelerado por IA.**
+
+Sou analista de TI e estudante de Ciência da Computação. Transformo necessidades reais da TI e do chão de fábrica em ferramentas que resolvem o problema, usando IA para entregar mais rápido sem abrir mão de organização, segurança e testes.
 
 ## Projetos em destaque
 
