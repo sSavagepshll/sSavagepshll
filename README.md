@@ -25,3 +25,6 @@ Solicitações de cadastro com imagens, painel da equipe e notificações por e-
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+## Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Guilherme_dos_Anjos_Luz-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-dos-anjos-luz-20442635b/)
